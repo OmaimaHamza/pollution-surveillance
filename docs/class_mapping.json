@@ -1,0 +1,124 @@
+{
+  "version": "v1",
+  "class_names": [
+    "plastic_bottle",
+    "plastic_bag_wrapper",
+    "can",
+    "glass_bottle",
+    "paper_carton",
+    "plastic_cup_container",
+    "plastic_straw_utensil",
+    "plastic_cap_lid"
+  ],
+  "class_map": {
+    "plastic_bottle": [
+      "Clear plastic bottle",
+      "Other plastic bottle"
+    ],
+    "plastic_bag_wrapper": [
+      "Plastic film",
+      "Other plastic wrapper",
+      "Single-use carrier bag",
+      "Garbage bag",
+      "Crisp packet",
+      "Polypropylene bag",
+      "Six pack rings"
+    ],
+    "can": [
+      "Drink can",
+      "Food Can",
+      "Aerosol"
+    ],
+    "glass_bottle": [
+      "Glass bottle",
+      "Broken glass"
+    ],
+    "paper_carton": [
+      "Normal paper",
+      "Corrugated carton",
+      "Paper bag",
+      "Meal carton",
+      "Drink carton",
+      "Other carton",
+      "Magazine paper",
+      "Wrapping paper"
+    ],
+    "plastic_cup_container": [
+      "Disposable plastic cup",
+      "Paper cup",
+      "Foam cup",
+      "Glass cup",
+      "Other plastic cup",
+      "Plastic lid",
+      "Disposable food container",
+      "Other plastic container",
+      "Spread tub",
+      "Tupperware",
+      "Foam food container",
+      "Styrofoam piece"
+    ],
+    "plastic_straw_utensil": [
+      "Plastic straw",
+      "Paper straw",
+      "Plastic utensils"
+    ],
+    "plastic_cap_lid": [
+      "Plastic bottle cap",
+      "Metal bottle cap",
+      "Metal lid"
+    ]
+  },
+  "cat_name_to_new_class": {
+    "Clear plastic bottle": "plastic_bottle",
+    "Other plastic bottle": "plastic_bottle",
+    "Plastic film": "plastic_bag_wrapper",
+    "Other plastic wrapper": "plastic_bag_wrapper",
+    "Single-use carrier bag": "plastic_bag_wrapper",
+    "Garbage bag": "plastic_bag_wrapper",
+    "Crisp packet": "plastic_bag_wrapper",
+    "Polypropylene bag": "plastic_bag_wrapper",
+    "Six pack rings": "plastic_bag_wrapper",
+    "Drink can": "can",
+    "Food Can": "can",
+    "Aerosol": "can",
+    "Glass bottle": "glass_bottle",
+    "Broken glass": "glass_bottle",
+    "Normal paper": "paper_carton",
+    "Corrugated carton": "paper_carton",
+    "Paper bag": "paper_carton",
+    "Meal carton": "paper_carton",
+    "Drink carton": "paper_carton",
+    "Other carton": "paper_carton",
+    "Magazine paper": "paper_carton",
+    "Wrapping paper": "paper_carton",
+    "Disposable plastic cup": "plastic_cup_container",
+    "Paper cup": "plastic_cup_container",
+    "Foam cup": "plastic_cup_container",
+    "Glass cup": "plastic_cup_container",
+    "Other plastic cup": "plastic_cup_container",
+    "Plastic lid": "plastic_cup_container",
+    "Disposable food container": "plastic_cup_container",
+    "Other plastic container": "plastic_cup_container",
+    "Spread tub": "plastic_cup_container",
+    "Tupperware": "plastic_cup_container",
+    "Foam food container": "plastic_cup_container",
+    "Styrofoam piece": "plastic_cup_container",
+    "Plastic straw": "plastic_straw_utensil",
+    "Paper straw": "plastic_straw_utensil",
+    "Plastic utensils": "plastic_straw_utensil",
+    "Plastic bottle cap": "plastic_cap_lid",
+    "Metal bottle cap": "plastic_cap_lid",
+    "Metal lid": "plastic_cap_lid"
+  },
+  "num_classes": 8,
+  "yolo_class_ids": {
+    "plastic_bottle": 0,
+    "plastic_bag_wrapper": 1,
+    "can": 2,
+    "glass_bottle": 3,
+    "paper_carton": 4,
+    "plastic_cup_container": 5,
+    "plastic_straw_utensil": 6,
+    "plastic_cap_lid": 7
+  }
+}

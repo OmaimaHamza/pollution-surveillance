@@ -1,0 +1,9 @@
+new_class,num_annotations,num_images,pct,old_cat_names
+plastic_bag_wrapper,850,522,28.19,"Plastic film, Other plastic wrapper, Single-use carrier bag, Garbage bag, Crisp packet, Polypropylene bag, Six pack rings"
+plastic_cup_container,453,328,15.02,"Disposable plastic cup, Paper cup, Foam cup, Glass cup, Other plastic cup, Plastic lid, Disposable food container, Other plastic container, Spread tub, Tupperware, Foam food container, Styrofoam piece"
+paper_carton,365,263,12.11,"Normal paper, Corrugated carton, Paper bag, Meal carton, Drink carton, Other carton, Magazine paper, Wrapping paper"
+plastic_bottle,335,263,11.11,"Clear plastic bottle, Other plastic bottle"
+plastic_cap_lid,299,239,9.92,"Plastic bottle cap, Metal bottle cap, Metal lid"
+can,273,179,9.05,"Drink can, Food Can, Aerosol"
+glass_bottle,242,88,8.03,"Glass bottle, Broken glass"
+plastic_straw_utensil,198,137,6.57,"Plastic straw, Paper straw, Plastic utensils"
