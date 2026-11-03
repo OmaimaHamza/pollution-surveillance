@@ -41,6 +41,3 @@ Le projet repose sur la **détection d'objets** : le modèle dessine un rectangl
 | 6 | `plastic_straw_utensil` | Pailles, ustensiles plastique |
 | 7 | `plastic_cap_lid` | Bouchons, couvercles plastique |
 
----
-
-## 🗂️ Structure du projet
