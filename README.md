@@ -1,7 +1,6 @@
 
 # Surveillance de la pollution et des déchets plastiques dans la rue
 
----
 
 ## Contexte
 
@@ -9,7 +8,6 @@ Les déchets plastiques jetés dans les rues polluent l'environnement et dégrad
 
 **Question du projet :** peut-on utiliser l'intelligence artificielle et une simple caméra pour détecter automatiquement les déchets dans une rue et mesurer le niveau de pollution en temps réel ?
 
----
 
 ## Objectifs
 
@@ -18,7 +16,6 @@ Les déchets plastiques jetés dans les rues polluent l'environnement et dégrad
 - Faire fonctionner le système **en temps réel** sur un flux vidéo.
 - Compter les déchets détectés et enregistrer les résultats pour estimer la pollution.
 
----
 
 ## Approche
 
