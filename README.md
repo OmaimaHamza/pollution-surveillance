@@ -1,8 +1,6 @@
 
 # Surveillance de la pollution et des déchets plastiques dans la rue
 
-Détection automatique des déchets plastiques en temps réel à l'aide de **YOLOv8** et d'une simple caméra de rue.
-
 ---
 
 ## Contexte
