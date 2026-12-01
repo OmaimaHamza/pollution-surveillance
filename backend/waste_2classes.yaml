@@ -1,0 +1,7 @@
+path: /kaggle/working/waste_2classes
+train: images/train
+val: images/val
+nc: 2
+names:
+- dechet_isole
+- dechet_non_isole

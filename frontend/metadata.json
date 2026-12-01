@@ -1,0 +1,6 @@
+{
+  "name": "Nadhafa.AI — Surveillance Municipale des Déchets",
+  "description": "Plateforme de supervision géospatiale par vision par ordinateur (YOLOv8s / ONNX) pour la propreté urbaine et la collecte des déchets de la Municipalité de Marrakech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
